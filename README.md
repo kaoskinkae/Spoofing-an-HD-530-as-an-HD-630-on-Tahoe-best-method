@@ -1,5 +1,9 @@
 # Presenting Intel HD 530 as HD 630 on macOS Tahoe
 
+> **Original work and credits**
+>
+> **Acidanthera and the WhateverGreen contributors** document the [Intel graphics patching methods](https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.en.md). The connector values here come from a specific Skylake setup.
+
 This Skylake example separates the reported device ID, memory settings and HDMI connector data. Treat the values as a record of one board. A changed model name alone cannot confirm acceleration.
 
 <img width="1465" height="272" alt="Screenshot" src="https://github.com/user-attachments/assets/c8c13296-ddf6-4dbd-93b9-375c612e42e2" />
@@ -45,3 +49,5 @@ These two XML entries are fragments of a DeviceProperties dictionary. Each Base6
 ## Test one output at a time
 
 Keep a bootable EFI backup. Record the original connector map, then test one change per boot. Check acceleration, HDMI audio, cable reconnection and wake separately. If an output goes dark, restore the previous EFI before testing a different route.
+
+[Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#spoofing-an-hd-530-as-an-hd-630-on-tahoe-best-method) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
