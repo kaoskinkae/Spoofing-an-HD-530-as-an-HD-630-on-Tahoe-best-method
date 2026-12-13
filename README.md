@@ -4,6 +4,8 @@
 >
 > **Acidanthera and the WhateverGreen contributors** document the [Intel graphics patching methods](https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.en.md). The connector values here come from a specific Skylake setup.
 
+[![guide · Tahoe](https://img.shields.io/badge/guide-Tahoe-166b72?style=flat)](https://github.com/kaoskinkae/Spoofing-an-HD-530-as-an-HD-630-on-Tahoe-best-method/releases) [![GitHub release downloads](https://img.shields.io/github/downloads/kaoskinkae/Spoofing-an-HD-530-as-an-HD-630-on-Tahoe-best-method/total?label=downloads&color=385878)](https://github.com/kaoskinkae/Spoofing-an-HD-530-as-an-HD-630-on-Tahoe-best-method/releases)
+
 This Skylake example separates the reported device ID, memory settings and HDMI connector data. Treat the values as a record of one board. A changed model name alone cannot confirm acceleration.
 
 <img width="1465" height="272" alt="Screenshot" src="https://github.com/user-attachments/assets/c8c13296-ddf6-4dbd-93b9-375c612e42e2" />
