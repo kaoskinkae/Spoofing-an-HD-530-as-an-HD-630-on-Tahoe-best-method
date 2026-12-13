@@ -51,3 +51,5 @@ These two XML entries are fragments of a DeviceProperties dictionary. Each Base6
 Keep a bootable EFI backup. Record the original connector map, then test one change per boot. Check acceleration, HDMI audio, cable reconnection and wake separately. If an output goes dark, restore the previous EFI before testing a different route.
 
 [Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#spoofing-an-hd-530-as-an-hd-630-on-tahoe-best-method) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
