@@ -10,6 +10,12 @@ This Skylake example separates the reported device ID, memory settings and HDMI 
 
 <img width="1465" height="272" alt="Screenshot" src="https://github.com/user-attachments/assets/c8c13296-ddf6-4dbd-93b9-375c612e42e2" />
 
+## Upstream releases · 2026-12-13
+
+Review [acidanthera/WhateverGreen 1.7.1](https://github.com/acidanthera/WhateverGreen/releases/tag/1.7.1) and its dependency [acidanthera/Lilu 1.7.2](https://github.com/acidanthera/Lilu/releases/tag/1.7.2) together before comparing framebuffer patches.
+
+[Verified package names, authors and checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
+
 ## Reference configuration
 
 [config.plist.zip (V1.0.0)](https://github.com/kaoskinkae/Spoofing-an-HD-530-as-an-HD-630-on-Tahoe-best-method/releases/tag/V1.0.0) records the example at `PciRoot(0x0)/Pci(0x2,0x0)`. Compare its graphics properties with your own configuration. Keep your existing EFI and machine identifiers.
