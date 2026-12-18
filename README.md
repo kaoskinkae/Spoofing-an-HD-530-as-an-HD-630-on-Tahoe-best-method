@@ -10,6 +10,12 @@ This Skylake example separates the reported device ID, memory settings and HDMI 
 
 <img width="1465" height="272" alt="Screenshot" src="https://github.com/user-attachments/assets/c8c13296-ddf6-4dbd-93b9-375c612e42e2" />
 
+## Open research · HD 530 without device-ID spoofing
+
+> **First attempt ended in a kernel panic.** The working example below uses `device-id = 12590000` and does not inject `AAPL,ig-platform-id`. The experimental SKLinKBL injector has not demonstrated acceleration with the original ID.
+
+[Study in English](SKLinKBL/README.md) · [Estudio en castellano](SKLinKBL/README.es.md) · [Claude’s original PDF](SKLinKBL/SKLinKBL-guia-completa.pdf) · [Share evidence in issue #2](https://github.com/kaoskinkae/Spoofing-an-HD-530-as-an-HD-630-on-Tahoe-best-method/issues/2)
+
 ## Upstream releases · 2026-12-13
 
 Review [acidanthera/WhateverGreen 1.7.1](https://github.com/acidanthera/WhateverGreen/releases/tag/1.7.1) and its dependency [acidanthera/Lilu 1.7.2](https://github.com/acidanthera/Lilu/releases/tag/1.7.2) together before comparing framebuffer patches.
